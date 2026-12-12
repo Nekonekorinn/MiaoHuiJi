@@ -1,0 +1,11 @@
+{
+  "display_name": "喵绘机",
+  "loading_order": 50,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Nekonekorinn (DC: miaoeko)",
+  "version": "34.0.0",
+  "homePage": "https://github.com/Nekonekorinn/MiaoHuiJi"
+}
