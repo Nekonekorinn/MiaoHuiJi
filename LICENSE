@@ -1,17 +1,13 @@
-MiaoHuiJi (喵绘机) Proprietary Personal-Use License
-Copyright (c) 2026 Nekonekorinn (Discord: nekomiaoo). All Rights Reserved.
+Copyright (c) 2026 Nekonekorinn. All Rights Reserved.
 
-版权所有 (c) 2026 Nekonekorinn (Discord: nekomiaoo)。保留所有权利。
+【喵绘机 (MiaoHuiJi) 专有个人非商业使用许可协议】
 
-1. 授权范围 (Grant of Personal Use)
-本软件「喵绘机 (MiaoHuiJi)」及其包含的所有源代码、编码载荷、内置导演提示词体系、UI 交互设计与原创手绘猫系 SVG 图标/猫耳资产，均受著作权法保护。仅授权终端用户通过 SillyTavern / TauriTavern 官方扩展安装入口免费下载并用于个人非商业娱乐使用。
+1. 授权范围：
+   本软件（含代码、界面视觉、SVG 矢量图标与交互设计）著作权归原作者 Nekonekorinn 所有，仅授权个人用户在 SillyTavern / TauriTavern 环境中免费安装与非商业自用。
 
-2. 严禁行为 (Strict Prohibitions)
-未经作者 Nekonekorinn 书面许可，严禁任何个人、组织或自动化程序从事以下行为：
-(a) 逆向工程、反混淆、解码、提取或扒取本项目的压缩编码代码、内置 Prompt 提示词、预设结构或原创 SVG 美术资产；
-(b) 复制、改名套壳、二次修改分发、镜像托管或将本项目任何部分合并至其他插件/脚本中发布；
-(c) 以任何形式进行商业售卖、付费代装、捆绑引流变现或有偿分发；
-(d) 将本项目的任何代码、文档、提示词或视觉资产用于人工智能模型训练、微调或语料库抓取（No AI Training / No Scraping）。
+2. 严禁行为：
+   - 严禁对本插件代码进行反编译、逆向解码、扒取源码或剥离版权标识；
+   - 严禁未经原作者书面授权的二次修改分发、换皮冒充原创或打包进任何收费整合包；
+   - 严禁任何形式的商业售卖、付费代装、引流变现或将本插件代码投喂至 AI 模型进行训练。
 
-3. 免责声明 (Disclaimer)
-本软件按“原样 (AS IS)”提供，作者不对第三方接口服务稳定性或用户自行生成的内容承担责任。一经安装或使用本软件，即视为完全同意并遵守本协议全部条款。
+保留追究一切侵权行为的权利。
