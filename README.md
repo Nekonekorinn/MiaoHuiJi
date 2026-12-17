@@ -1,19 +1,28 @@
-# 喵绘机 (MiaoHuiJi) · v38.0.0
+# 🐾 喵绘机 (MiaoHuiJi)
 
-适用于 **SillyTavern** 与 **TauriTavern (iOS / iPad / Android / PC)** 的 NovelAI V4.5 / V5 悬浮绘画、剧情自动分镜插画与整章漫改平台扩展。
+**Version:** `v38.6.1`  
+**Author:** Nekonekorinn (Discord: `miaoeko` / `nekomiaoo`)
 
-### ✨ v38.0.0 更新亮点
-- **喵漫 v38.0 四栏连载平台 & 整章带字漫改工作台**：全新「首页 / 分类 / 书架 / 我的」四栏独立漫画中心，支持一键读取全部或指定区间楼层正文，自动编排连贯多页二维分镜脚本并成漫上架。
-- **前端高清中文气泡嵌字 & NAI 原生 `Text:` 双引擎**：支持手指自由拖拽对白/心声/旁白/炸裂气泡、实时改字与一键离屏合成导出高清带字 PNG；同时原生兼容 NAI V4.5/V5 句尾 `Text:` 语法及按需生成的章末网友追更热评小剧场。
-- **PC / 笔记本大屏自适应与右下角无极拖拽缩放**：手机与 iPad 窄屏保持灵巧，电脑大屏自动舒展黄金比例并支持自由拉宽拉高。
-- **识图硬锚点瞬时表情净化 & 版本快捷更新**：修复参考图识人误录张嘴/瞬时微表情问题；内置 GitHub + jsDelivr 双通道版本更新提醒与一键快捷升级。
-
-### 📦 一键安装方式
-打开酒馆顶部 **扩展 (Extensions)** -> **安装扩展 (Install Extension)**，粘贴以下仓库地址：
-
-```text
-https://github.com/Nekonekorinn/MiaoHuiJi
-```
+SillyTavern / TauriTavern 专属 NovelAI 自动插画、高定轻薄多主题与 **喵漫** 全彩连载工作台扩展。
 
 ---
-**© 2026 Nekonekorinn. All Rights Reserved.** 仅供个人免费非商业使用，严禁反编译、二改分发与任何商业用途。
+
+## 📦 安装与更新方式
+
+### 1. 首次安装
+1. 打开酒馆顶栏 **扩展 (Extensions / 积木图标)** -> **安装扩展 (Install Extension)**；
+2. 粘贴本仓库地址：
+   ```text
+   https://github.com/Nekonekorinn/MiaoHuiJi
+   ```
+3. 点击安装并刷新页面即可在右下角看到喵绘机悬浮标。
+
+### 2. 版本更新
+- 当喵绘机面板顶栏提示 **发现新版本** 时，打开酒馆 **扩展 -> 管理扩展 (Manage Extensions)**，点击 `喵绘机 (MiaoHuiJi)` 右侧的更新图标即可升级（本地收藏库、OC、衣柜与漫画存档均保存在浏览器本地数据库中，更新插件不会丢失数据）。
+
+---
+
+## ⚖️ 版权与许可声明
+
+Copyright (c) 2026 **Nekonekorinn**. All Rights Reserved.  
+本仓库仅用于酒馆扩展分发安装，**并非开源项目**。严禁逆向解码、扒取内置导演提示词与原创视觉资产、改名二传或用于任何商业/付费代搭用途，详见 [LICENSE](./LICENSE)。
