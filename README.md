@@ -1,6 +1,6 @@
 # 🐾 喵绘机 (MiaoHuiJi)
 
-**Version:** `v38.6.1`  
+**Version:** `v38.8.0`  
 **Author:** Nekonekorinn (Discord: `miaoeko` / `nekomiaoo`)
 
 SillyTavern / TauriTavern 专属 NovelAI 自动插画、高定轻薄多主题与 **喵漫** 全彩连载工作台扩展。
