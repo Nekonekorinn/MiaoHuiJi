@@ -1,7 +1,7 @@
 # 🐾 喵绘机 (MiaoHuiJi)
 
-**Version:** `v38.8.0`  
-**Author:** Nekonekorinn (Discord: `miaoeko` / `nekomiaoo`)
+**Version:** `v38.8.1`  
+**Author:** Nekonekorinn (Discord: `miaoeko`)
 
 SillyTavern / TauriTavern 专属 NovelAI 自动插画、高定轻薄多主题与 **喵漫** 全彩连载工作台扩展。
 
@@ -22,7 +22,7 @@ SillyTavern / TauriTavern 专属 NovelAI 自动插画、高定轻薄多主题与
 
 ---
 
-## ⚖️ 版权与许可声明
+## ⚖️ 使用说明与版权约定
 
-Copyright (c) 2026 **Nekonekorinn**. All Rights Reserved.  
-本仓库仅用于酒馆扩展分发安装，**并非开源项目**。严禁逆向解码、扒取内置导演提示词与原创视觉资产、改名二传或用于任何商业/付费代搭用途，详见 [LICENSE](./LICENSE)。
+Copyright (c) 2026 **Nekonekorinn** (Discord: `miaoeko`). All Rights Reserved.  
+本项目免费供个人非商业学习与娱乐使用；严禁任何商业用途、倒卖或付费代装，严禁非 Nekonekorinn 本人未经许可进行修改、二传二改或拆分扒取，严禁投喂 AI 进行逆向还原或像素级克隆复刻。完整条款详见 [LICENSE](./LICENSE)。
