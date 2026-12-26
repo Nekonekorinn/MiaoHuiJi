@@ -1,4 +1,4 @@
-# 喵绘机 (MiaoHuiJi) `v1.0.8-R5`
+# 喵绘机 (MiaoHuiJi) `v1.0.8-R6`
 
 > SillyTavern / TauriTavern 悬浮生图工作台 & **喵漫** 全彩连载漫画分镜引擎（适配 NovelAI V4.5 / V5）  
 > 作者：**Nekonekorinn**（Discord: `miaoeko`）
@@ -15,7 +15,7 @@ https://github.com/Nekonekorinn/MiaoHuiJi
 
 ---
 
-## `v1.0.8-R5` 本次更新要点
+## `v1.0.8-R6` 本次更新要点
 
 1. **多图重 Roll 悬浮磨砂微胶囊**：升级为 `30px` 苹果原生磨砂（`60%` / `16px`）悬浮微胶囊（支持单选 `图1~4` / `页1~N` 或 `全部` 一键重 Roll），纯 GPU 弹簧动效，零页面跳动。
 2. **8 套主题与自定义高定色实时顺色**：正文句末插图收纳裸图标与重 Roll 微胶囊全面跟随喵绘机当前激活主题及自定义调色盘实时顺色。
