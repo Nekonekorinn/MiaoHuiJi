@@ -1,3 +1,11 @@
+# 喵绘机 v1.0.7 更新说明
+
+* 全界面下拉框防切字：清零 .nai-select 在 iOS Safari / WebKit 下的上下内边距并换用定制下拉小箭头，放宽审词弹窗画幅框、预设 System 角色框与快速选分类框的高度和宽度。
+* 预设符号防吞笔画：.meowsp 预设原始条目名不变，♀ / ♂ 前端映射为 Font Awesome 矢量图标，其余装饰符号走系统符号字体栈并留足行高。
+* 「禁止思考 / 低思考」穿透酒馆后端：custom_include_body 强制透传，兼容 Gemini / Hydrogen 等模型的 thinking_config.thinking_budget 与 reasoning_effort 多级降级链。
+
+---
+
 # 喵绘机 v1.0.6 R13 更新说明
 
 * 4.5 简短 Tag 与工作台精修。

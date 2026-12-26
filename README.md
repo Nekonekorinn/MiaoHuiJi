@@ -83,4 +83,4 @@
 
 ## 📝 更新日志
 
-见 [CHANGELOG.md](CHANGELOG.md)。当前版本 v1.0.6 R13。
+见 [CHANGELOG.md](CHANGELOG.md)。当前版本 v1.0.7。
