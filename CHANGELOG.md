@@ -1,3 +1,9 @@
+# 喵绘机 v1.0.8-R1 更新说明
+
+* 本地反代思考控制专修：修复本地反代静默忽略 extra_body 导致「禁止思考 / 低思考」不生效，兼容 YAML 格式 custom_include_body 合并与 custom_exclude_body 防误删，补齐关闭工具通道及 Google 源下的思考参数透传。
+
+---
+
 # 喵绘机 v1.0.7 更新说明
 
 * 全界面下拉框防切字：清零 .nai-select 在 iOS Safari / WebKit 下的上下内边距并换用定制下拉小箭头，放宽审词弹窗画幅框、预设 System 角色框与快速选分类框的高度和宽度。
